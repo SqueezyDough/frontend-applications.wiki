@@ -14,7 +14,8 @@
 * Er is al een boilerplate beschikbaar
 
 ## 16-10-2019
-* Concept bedacht en besproken met Cindy
+* Concept bedacht en schetsen bij gemaakt
+* Digitale uitwerking van 1 scherm
 * Sparql workshop met gekke Ivo
 * gekut met sparql
 
