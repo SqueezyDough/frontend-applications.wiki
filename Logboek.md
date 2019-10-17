@@ -6,10 +6,9 @@
 * Code examples bekeken van Svelte
 * Boilerplate geforked en begin gemaakt aan aanpassen
 * Repo gemaakt voor FE-APP
-* Voordelen van Svelte
 
-## Svelte research
-Je hoeft een stuk minder code te schrijven dan bij Vue of React
-Code is reactive. Functies kunnen automatisch opnieuw worden uitgevoerd wanneer er een waarde veranderd
-Makkelijk om te beginnen. Code is niet heel ingewikkeld
-Er is al een boilerplate beschikbaar
+## Voordelen van Svelte
+* Je hoeft een stuk minder code te schrijven dan bij Vue of React
+* Code is reactive. Functies kunnen automatisch opnieuw worden uitgevoerd wanneer er een waarde veranderd
+* Makkelijk om te beginnen. Code is niet heel ingewikkeld
+* Er is al een boilerplate beschikbaar
