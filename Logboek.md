@@ -7,7 +7,7 @@
 * Boilerplate geforked en begin gemaakt aan aanpassen
 * Repo gemaakt voor FE-APP
 
-## Voordelen van Svelte
+### Voordelen van Svelte
 * Je hoeft een stuk minder code te schrijven dan bij Vue of React
 * Code is reactive. Functies kunnen automatisch opnieuw worden uitgevoerd wanneer er een waarde veranderd
 * Makkelijk om te beginnen. Code is niet heel ingewikkeld
@@ -17,3 +17,11 @@
 * Concept bedacht en besproken met Cindy
 * Sparql workshop met gekke Ivo
 * gekut met sparql
+
+## 17-10-2019
+* Geprobeerd om de mooiste sparql query te schrijven
+* Svelte template weggegooid om het vervolgens weer opnieuw te maken
+* Svelte tutorial gedaan
+* M'n prachtige query door js laten uitvoeren
+* HTML genereren op basis van de results uit de query
+
