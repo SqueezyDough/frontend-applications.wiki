@@ -12,3 +12,8 @@
 * Code is reactive. Functies kunnen automatisch opnieuw worden uitgevoerd wanneer er een waarde veranderd
 * Makkelijk om te beginnen. Code is niet heel ingewikkeld
 * Er is al een boilerplate beschikbaar
+
+## 16-10-2019
+* Concept bedacht en besproken met Cindy
+* Sparql workshop met gekke Ivo
+* gekut met sparql
