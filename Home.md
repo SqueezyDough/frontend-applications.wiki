@@ -20,7 +20,7 @@
 <a name="1"></a>
 ## Weekly Report 1
 ### Weekly review
-The week started with a visit to 
+The week started with a visit to the Dutch Tropenmuseum. We were introduced to the assignment and we could look around for some inspiration. 
 
 #### Accomplishments
 - [X] Researched Svelte framework
