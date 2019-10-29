@@ -1,5 +1,5 @@
-# Week 1
-
+# Weekly report
+## 1
 ## 15-10-2019
 
 * Documentatie Svelte doorgenomen
@@ -25,3 +25,8 @@
 * Svelte tutorial gedaan
 * M'n prachtige query door js laten uitvoeren
 * HTML genereren op basis van de results uit de query
+
+## 2 - Herfstvakantie
+### Going Dark
+![](https://thumbs.gfycat.com/BeautifulAnotherHamadryas-size_restricted.gif)
+
