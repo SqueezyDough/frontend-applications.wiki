@@ -19,6 +19,10 @@
 ## Weekly Report 1
 ### Weekly review
 
+#### Struggles
+
+#### Accomplishments
+
 ### Documentation
 [](Svelte)
 
