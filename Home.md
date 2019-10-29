@@ -9,11 +9,15 @@
 
 * [Weekly report 2](#2)
 * * [Weekly review](#2.1)
+* * * [Accomplishments](#2.1.1)
+* * * [Struggles](#2.1.2)
 * * [Documentation](#2.2)
 * * [Skills gained](#2.3)
 
 * [Weekly report 3](#3)
 * * [Weekly review](#3.1)
+* * * [Accomplishments](#3.1.1)
+* * * [Struggles](#3.1.2)
 * * [Documentation](#3.2)
 * * [Skills gained](#3.3)
 
