@@ -2,6 +2,8 @@
 ## Table of contents
 * [Weekly report 1](#1)
 * * [Weekly review](#1.1)
+* * * [Accomplishments](#1.1.1)
+* * * [Struggles](#1.1.2)
 * * [Documentation](#1.2)
 * * [Skills gained](#1.3)
 
@@ -18,36 +20,28 @@
 <a name="1"></a>
 ## Weekly Report 1
 ### Weekly review
-
-#### Struggles
+The week started with a visit to 
 
 #### Accomplishments
+- [X] Researched Svelte framework
+- [X] Came up with a concept and made some sketches
+- [X] Forked a Svelte boilerplate
+- [X] Created a Sparql query to fetch data
+- [X] Created simple app structure
+- [X] Dynamically generate HTML from data
+- [X] Pass data to a separate component using props
+
+#### Struggles
+- [ ] Create a robust app structure for Svelte. Svelte offers little guidance in this regard.
+- [ ] Load data from app instance, then pass it to the component. I struggle to import the query from another file.
 
 ### Documentation
 [](Svelte)
 
 ### Skills gained
-
-* Documentatie Svelte doorgenomen
-* Code examples bekeken van Svelte
-* Boilerplate geforked en begin gemaakt aan aanpassen
-* Repo gemaakt voor FE-APP
-
-* Je hoeft een stuk minder code te schrijven dan bij Vue of React
-* Code is reactive. Functies kunnen automatisch opnieuw worden uitgevoerd wanneer er een waarde veranderd
-* Makkelijk om te beginnen. Code is niet heel ingewikkeld
-* Er is al een boilerplate beschikbaar
-
-* Concept bedacht en schetsen bij gemaakt
-* Digitale uitwerking van 1 scherm
-* Sparql workshop met gekke Ivo
-* gekut met sparql
-
-* Geprobeerd om de mooiste sparql query te schrijven
-* Svelte template weggegooid om het vervolgens weer opnieuw te maken
-* Svelte tutorial gedaan
-* M'n prachtige query door js laten uitvoeren
-* HTML genereren op basis van de results uit de query
+* Work with Sparql
+* Fetch data using javascript
+* Create components
 
 ## Weekly Report 2 - Herfstvakantie
 ### Going Dark
