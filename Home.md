@@ -2,8 +2,6 @@
 ## Table of contents
 * [Weekly report 1](#1)
 * * [Weekly review](#1.1)
-In Leiden kreeg ik het Svelte framework toegewezen. Dit framework was bij mij nog niet bekend. Het bleek ook een relatief ni
-
 * * [Documentation](#1.2)
 * * [Skills gained](#1.3)
 
@@ -20,7 +18,7 @@ In Leiden kreeg ik het Svelte framework toegewezen. Dit framework was bij mij no
 <a name="1"></a>
 ## Weekly Report 1
 ### Weekly review
-
+In Leiden kreeg ik het Svelte framework toegewezen. Om te weten te komen hoe dit framework werkte heb ik veel onderzoek gedaan. Hiervoor heb ik een aparte pagina gemaakt.
 
 ### Documentation
 [](Svelte)
@@ -53,7 +51,7 @@ In Leiden kreeg ik het Svelte framework toegewezen. Dit framework was bij mij no
 ![](https://thumbs.gfycat.com/BeautifulAnotherHamadryas-size_restricted.gif)
 
 ### Skills gained
-* Unlocked the M4 assault rifle
+* `npm install m4-assault-rifle`
 * `git gut --camping`
 * Learned that the Road of Death was bombed by the "Russians"
 * Spawn-trapping on Piccadilly Circus
