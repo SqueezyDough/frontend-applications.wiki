@@ -1,9 +1,27 @@
-# Report 1
-## Weekly review
+# Weekly reports
+## Table of contents
+* [Weekly report 1](#1)
+* * [Weekly review](#1.1)
+* * [Documentation](#1.2)
+* * [Skills gained](#1.3)
+* [Weekly report 2](#2)
+* * [Weekly review](#2.1)
+* * [Documentation](#2.2)
+* * [Skills gained](#2.3)
+* [Weekly report 2](#3)
+* * [Weekly review](#3.1)
+* * [Documentation](#3.2)
+* * [Skills gained](#3.3)
+
+<a name="1"></a>
+## Weekly Report 1
+### Weekly review
 
 
 ### Documentation
 [](Svelte)
+
+### Skills gained
 
 * Documentatie Svelte doorgenomen
 * Code examples bekeken van Svelte
@@ -26,11 +44,15 @@
 * M'n prachtige query door js laten uitvoeren
 * HTML genereren op basis van de results uit de query
 
-# Report 2 - Herfstvakantie
-## Going Dark
+## Weekly Report 2 - Herfstvakantie
+### Going Dark
 ![](https://thumbs.gfycat.com/BeautifulAnotherHamadryas-size_restricted.gif)
 
-# Report 3
-## Weekly review
+### Skills gained
+* Quick-scope with the M4 assault rifle
+
+## Weekly Report 3
+### Weekly review
 ### Documentation
+### Skills gained
 
