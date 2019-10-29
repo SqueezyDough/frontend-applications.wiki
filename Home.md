@@ -18,7 +18,6 @@
 <a name="1"></a>
 ## Weekly Report 1
 ### Weekly review
-In Leiden kreeg ik het Svelte framework toegewezen. Om te weten te komen hoe dit framework werkte heb ik veel onderzoek gedaan. Hiervoor heb ik een aparte pagina gemaakt.
 
 ### Documentation
 [](Svelte)
