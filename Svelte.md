@@ -10,7 +10,7 @@
 
 ## Cons
 - hard to master
-- very small community (few examples/published guides, dead stackoverflow)
+- very small community (few examples/published guides, dead stackoverflow or other community forums)
 - minimal documentation available
 - you have to come up with your own application structure to build a robust application
 
