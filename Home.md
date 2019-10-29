@@ -2,13 +2,17 @@
 ## Table of contents
 * [Weekly report 1](#1)
 * * [Weekly review](#1.1)
+In Leiden kreeg ik het Svelte framework toegewezen. Dit framework was bij mij nog niet bekend. Het bleek ook een relatief ni
+
 * * [Documentation](#1.2)
 * * [Skills gained](#1.3)
+
 * [Weekly report 2](#2)
 * * [Weekly review](#2.1)
 * * [Documentation](#2.2)
 * * [Skills gained](#2.3)
-* [Weekly report 2](#3)
+
+* [Weekly report 3](#3)
 * * [Weekly review](#3.1)
 * * [Documentation](#3.2)
 * * [Skills gained](#3.3)
@@ -49,7 +53,12 @@
 ![](https://thumbs.gfycat.com/BeautifulAnotherHamadryas-size_restricted.gif)
 
 ### Skills gained
-* Quick-scope with the M4 assault rifle
+* Unlocked the M4 assault rifle
+* `git gut --camping`
+* Learned that the Road of Death was bombed by the "Russians"
+* Spawn-trapping on Piccadilly Circus
+* Cry on reddit about bad design decisions
+* Search for Modern warfare videos on Youtube that agree with my views
 
 ## Weekly Report 3
 ### Weekly review
