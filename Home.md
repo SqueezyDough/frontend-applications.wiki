@@ -26,6 +26,14 @@
 ### Weekly review
 The week started with a visit to the Dutch Tropenmuseum. We were introduced to the assignment and we could look around for some inspiration. 
 
+The next day we moved to our working place in Leiden. After the first few presentations I've worked on my first draft for my concept. It took some time to come up with a concept but after a while I decided to focus on tourists who go/went to Asia. The is still some ignorance about Asian gods statues. Tourists mostly identify the all as Buddha. This isn't remotely true. Since our client has a big collection of gods statues, they can easily provide me with enough data to show to my target audience.
+
+After this rather hort ideation phase I've done some research about Svelte itself an downloaded its template. More on Svelte in the documentation.
+
+My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query.
+
+The next step was to put the query in javascript. 
+
 #### Accomplishments
 - [X] Researched Svelte framework
 - [X] Came up with a concept and made some sketches
