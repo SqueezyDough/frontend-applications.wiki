@@ -32,7 +32,7 @@ After this rather hort ideation phase I've done some research about Svelte itsel
 
 My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query.
 
-The next step was to put the query in javascript. 
+The next step was to put the query in javascript. Laurens already made an example for this, I only had to implement into my framework. This did take more effort than I originally thought, but after an hour or so I've managed to do it.
 
 #### Accomplishments
 - [X] Researched Svelte framework
