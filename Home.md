@@ -39,15 +39,18 @@ The next step was to put the query in javascript. Laurens already made an exampl
 ##### Building Components
 Another challenge was to create a component which loads the data and generate HTML. In Svelte this is rather easy to do though and it is well documented on the Svelte website. I write more on this in the documentation section but in short it looks something like this:
 
-1. Create a component element
-`<Card/>`
+1. Create a component element like this `<Card/>`
 
-2. Create the card.svelte component file
+2. Create the Card.svelte component file
 
-3. Load the data in the component.
+3. Load the data within the component.
 
 ##### Declaring props
-To create smarter components it is better to pass the data to a component instead of fetching from the component itself. This
+To create smarter components it is better to pass the data to a component instead of fetching from the component itself. This makes it so the component still works with other data. I've had to look into props to make this work and again this is rather simple to do.
+
+`<Card {data}/>`
+
+`data` here is the variable that holds all filtered results from my query.
 
 #### Accomplishments
 - [X] Researched Svelte framework
