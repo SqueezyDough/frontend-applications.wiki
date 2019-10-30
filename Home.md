@@ -24,15 +24,30 @@
 <a name="1"></a>
 ## Weekly Report 1
 ### Weekly review
+##### Getting started
 The week started with a visit to the Dutch Tropenmuseum. We were introduced to the assignment and we could look around for some inspiration. 
 
 The next day we moved to our working place in Leiden. After the first few presentations I've worked on my first draft for my concept. It took some time to come up with a concept but after a while I decided to focus on tourists who go/went to Asia. The is still some ignorance about Asian gods statues. Tourists mostly identify the all as Buddha. This isn't remotely true. Since our client has a big collection of gods statues, they can easily provide me with enough data to show to my target audience.
 
-After this rather hort ideation phase I've done some research about Svelte itself an downloaded its template. More on Svelte in the documentation.
+After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. More on Svelte in the documentation.
 
+##### My first experience with Sparql
 My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query.
 
 The next step was to put the query in javascript. Laurens already made an example for this, I only had to implement into my framework. This did take more effort than I originally thought, but after an hour or so I've managed to do it.
+
+##### Building Components
+Another challenge was to create a component which loads the data and generate HTML. In Svelte this is rather easy to do though and it is well documented on the Svelte website. I write more on this in the documentation section but in short it looks something like this:
+
+1. Create a component element
+`<Card/>`
+
+2. Create the card.svelte component file
+
+3. Load the data in the component.
+
+##### Declaring props
+To create smarter components it is better to pass the data to a component instead of fetching from the component itself. This
 
 #### Accomplishments
 - [X] Researched Svelte framework
