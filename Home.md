@@ -52,7 +52,7 @@ To create smarter components it is better to pass the data to a component instea
 
 `data` here is the variable that holds all filtered results from my query.
 
-#### Application structure
+##### Application structure
 A good application structure is always the most important thing I keep in mind when I'm developing. Most of the time other students build their prototype faster than myself, because I put a lot of thought and time to try to develop a good application structure. I try to keep things modular so scalability will not become an issue later. Even though it might never become in issue in the first place (because this app is rather small) I still try my best to create a good application structure simply because it challenges me to think about scalibility, naming and a separation of concerns. All of this is fundamental to building apps in my opinion. 
 
 More about how I did it with Svelte in the docs!
@@ -90,8 +90,43 @@ More about how I did it with Svelte in the docs!
 * Cry on reddit about bad design decisions
 * Search for Modern warfare videos on Youtube that agree with my views
 
+<a name="3"></a>
 ## Weekly Report 3
 ### Weekly review
-### Documentation
-### Skills gained
+##### Fetch data from App instance
+A very important thing I wanted to achieve was to load all the data from the App.svelte file and pass it via props to the corresponding component. I didn't want the query right inside the file, but I wanted it to be a separate file and import it like a module. This was quite the challenge with Svelte as it is designed to just pass data to components and not the other way around. In fact this was the hardest challenge thus far and it did cost me perhaps a whole day to make it work. After some help from Martijn we figured out that if you were to import a js file which only holds a function, the entire file basically will be inserted and you will be able to call the function as it were defined in the file itself. Ultimately the code looks like this:
+
+```
+import fetchData from './data/fetchStatues.js'
+
+onMount( async () => {
+    let rawData = await fetchData();
+})
+```
+
+This had to be a async function since fetching data was asynchronous by default. As you can see I call the fetchData function from here while the file containing the function is imported.
+
+### Filtering the results
+Another major thing I have done is filtering the results I got from the query so it would no longer give me items with no image or with no useful title. The entire function now looks like this:
+```
+onMount( async () => {
+    let rawData = await fetchData();
+
+    let filterNoImage = [
+      "http://collectie.wereldculturen.nl/cc/imageproxy.ashx?server=localhost&port=17581&filename=images/Images/TM//tm-3317-1.jpg",
+      "http://collectie.wereldculturen.nl/cc/imageproxy.ashx?server=localhost&port=17581&filename=images/Images/TM//tm-343-1b.jpg",
+      "http://collectie.wereldculturen.nl/cc/imageproxy.ashx?server=localhost&port=17581&filename=images/Images/WM//002741.jpg"
+    ]
+
+    // only show data with actual names
+    results = rawData.filter( item => {
+      return item.title.value
+      !== "Godenbeeld" &&
+      item.image.value !== filterNoImage[0] &&
+      item.image.value !== filterNoImage[1] &&
+      item.image.value !== filterNoImage[2]
+    })
+  })
+``` 
+Images urls that are no-image files are saved in this query. Sadly I had to do this manually as you can't see it by looking at the url. The results are then filtered using a filter function. Another thing I'm not happy about is that I have to give an index number from the array. I've tried to do it with a map or forEach but wasn't successful.
 
