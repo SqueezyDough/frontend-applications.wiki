@@ -8,7 +8,6 @@
 * * [Weekly review](#1.1)
 * * * [Accomplishments](#1.1.1)
 * * * [Struggles](#1.1.2)
-* * [Documentation](#1.2)
 * * [Skills gained](#1.3)
 
 * [Weekly report 2](#2)
@@ -18,7 +17,6 @@
 * * [Weekly review](#3.1)
 * * * [Accomplishments](#3.1.1)
 * * * [Struggles](#3.1.2)
-* * [Documentation](#3.2)
 * * [Skills gained](#3.3)
 
 <a name="1"></a>
@@ -30,7 +28,7 @@ The week started with a visit to the Dutch Tropenmuseum. We were introduced to t
 
 The next day we moved to our working place in Leiden. After the first few presentations I've worked on my first draft for my concept. It took some time to come up with a concept but after a while I decided to focus on tourists who go/went to Asia. The is still some ignorance about Asian gods statues. Tourists mostly identify the all as Buddha. This isn't remotely true. Since our client has a big collection of gods statues, they can easily provide me with enough data to show to my target audience.
 
-After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. More on Svelte in the documentation.
+After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. 
 
 ##### My first experience with Sparql
 My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query. it looks like this:
@@ -78,7 +76,7 @@ I fetch all "Godenbeeld" items from Southeast Asia + getting the titles and imag
 The next step was to put the query in javascript. Laurens already made an example for this, I only had to implement into my framework. This did take more effort than I originally thought, but after an hour or so I've managed to do it. You can see the function at the bottom. It isn't really rocket science.
 
 ##### Building Components
-Another challenge was to create a component which loads the data and generate HTML. In Svelte this is rather easy to do though and it is well documented on the Svelte website. I write more on this in the documentation section but in short it looks something like this:
+Another challenge was to create a component which loads the data and generate HTML. In Svelte this is rather easy to do though and it is well documented on the Svelte website. It looks something like this:
 
 1. Create a component element like this `<Card/>`
 
@@ -96,7 +94,7 @@ To create smarter components it is better to pass the data to a component instea
 ##### Application structure
 A good application structure is always the most important thing I keep in mind when I'm developing. Most of the time other students build their prototype faster than myself, because I put a lot of thought and time to try to develop a good application structure. I try to keep things modular so scalability will not become an issue later. Even though it might never become in issue in the first place (because this app is rather small) I still try my best to create a good application structure simply because it challenges me to think about scalibility, naming and a separation of concerns. All of this is fundamental to building apps in my opinion. 
 
-More about how I did it with Svelte in the docs!
+Thinking about application structure using Svelte was challenging, but ultimately made it so I really learned to power and limitations of Svelte. Svelte comes with a very minimal structure out of the box and its documentation offers no guidance how to create new layers of complexity. I had to look at other example projects from the community to know how they did it. One thing that became clear that everyone does it slightly different. I'm sure my application is different from the others too. 
 
 <a name="1.1.1"></a>
 #### Accomplishments
@@ -112,10 +110,6 @@ More about how I did it with Svelte in the docs!
 #### Struggles
 - [ ] Create a robust app structure for Svelte. Svelte offers little guidance in this regard.
 - [ ] Load data from app instance, then pass it to the component. I struggle to import the query from another file.
-
-<a name="1.2"></a>
-### Documentation
-[Svelte docs!](https://github.com/SqueezyDough/frontend-applications/wiki/Svelte)
 
 <a name="1.3"></a>
 ### Skills gained
@@ -181,7 +175,7 @@ onMount( async () => {
 Images urls that are no-image files are saved in this query. Sadly I had to do this manually as you can't see it by looking at the url. The results are then filtered using a filter function. Another thing I'm not happy about is that I have to give an index number from the array. I've tried to do it with a map or forEach but wasn't successful.
 
 ##### Repurposing the homepage
-With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component. I'll explain more on routing in the docs. For now I focus on latter 2.
+With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component.
 
 ```
 // Home.svelte
@@ -272,10 +266,6 @@ With this code my app was basically finished. It only lacked some styling. Since
 <a name="3.1.2"></a>
 #### Struggles
 - [ ] Deploying App
-
-<a name="3.2"></a>
-### Documentation
-[Svelte docs!](https://github.com/SqueezyDough/frontend-applications/wiki/Svelte)
 
 <a name="3.3"></a>
 ### Skills gained
