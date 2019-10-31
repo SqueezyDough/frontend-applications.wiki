@@ -106,7 +106,7 @@ onMount( async () => {
 
 This had to be a async function since fetching data was asynchronous by default. As you can see I call the fetchData function from here while the file containing the function is imported.
 
-### Filtering the results
+##### Filtering the results
 Another major thing I have done is filtering the results I got from the query so it would no longer give me items with no image or with no useful title. The entire function now looks like this:
 ```
 onMount( async () => {
@@ -129,4 +129,32 @@ onMount( async () => {
   })
 ``` 
 Images urls that are no-image files are saved in this query. Sadly I had to do this manually as you can't see it by looking at the url. The results are then filtered using a filter function. Another thing I'm not happy about is that I have to give an index number from the array. I've tried to do it with a map or forEach but wasn't successful.
+
+##### repurposing the homepage
+With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component. I'll explain more on routing in the docs. For now I focus on latter 2.
+
+```
+ import Button from '../components/Button.svelte'
+
+    export let results;
+
+    // create new (simple) objects from results
+    $: objects = results.map( item => {
+        let region = {
+            uri : item.place.value.split('/').pop(),
+            name : item.placeName.value
+        }
+
+        return region;
+    });
+
+    // https://ilikekillnerds.com/2016/05/removing-duplicate-objects-array-property-name-javascript/
+    function removeDuplicates(array, prop) {
+        return array.filter((obj, pos, arr) => {
+            return arr.map(mapObj => mapObj[prop]).indexOf(obj[prop]) === pos;
+        });
+    }
+
+    $: regions = removeDuplicates(objects, "uri")
+```
 
