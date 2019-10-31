@@ -115,7 +115,7 @@ More about how I did it with Svelte in the docs!
 
 <a name="1.2"></a>
 ### Documentation
-[](Svelte)
+[Svelte docs!](https://github.com/SqueezyDough/frontend-applications/wiki/Svelte)
 
 <a name="1.3"></a>
 ### Skills gained
@@ -275,7 +275,7 @@ With this code my app was basically finished. It only lacked some styling. Since
 
 <a name="3.2"></a>
 ### Documentation
-[](Svelte)
+[Svelte docs!](https://github.com/SqueezyDough/frontend-applications/wiki/Svelte)
 
 <a name="3.3"></a>
 ### Skills gained
