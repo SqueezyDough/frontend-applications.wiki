@@ -209,3 +209,25 @@ I simply say here when you request region with an id (region uri in this case) s
 
 ##### Creating modular css
 With this code my app was basically finished. It only lacked some styling. Since my internship last year, creating a good structure for your css has been just as important as the application structure itself. Since the tight time schedule I used sass again to create a modular css framework, but since svelte is component based it required a new approach for implementation. Components should be as small as possible for its code and also its styling. It should be standing on its own and still work and look the same in other contexts. This creates a problem though, since you don't want to declare the same font-size every single time. Whenever a global style changes the component should adapt to that as well. I chose to create a global sass file which I include into a component when I want to use global styles and add styles which are strictly of importance to the component itself to the component. Furthermore I create partial sass files to create a separation of concerns. So a sass file for base styles and another to save my variables.
+
+#### Accomplishments
+- [X] Import functions from a separate js file
+- [X] Fetch data from App.svelte and pass it to components
+- [X] Make routing possible
+- [X] Filtering the results from the query
+- [X] Repurposing the homepage and create a new region page
+- [X] Dynamically get the region names from the results and generate links from them
+- [X] Create a CSS structure
+- [X] Add some basic styling
+
+#### Struggles
+- [ ] Deploying App
+
+### Documentation
+[](Svelte)
+
+### Skills gained
+* How to import functions
+* Exercise with filtering arrays and more complex arrays containing objects
+* Found a new approach for using sass with components
+* Better understanding about the power and limitations of Svelte overall
