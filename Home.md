@@ -52,6 +52,11 @@ To create smarter components it is better to pass the data to a component instea
 
 `data` here is the variable that holds all filtered results from my query.
 
+#### Application structure
+A good application structure is always the most important thing I keep in mind when I'm developing. Most of the time other students build their prototype faster than myself, because I put a lot of thought and time to try to develop a good application structure. I try to keep things modular so scalability will not become an issue later. Even though it might never become in issue in the first place (because this app is rather small) I still try my best to create a good application structure simply because it challenges me to think about scalibility, naming and a separation of concerns. All of this is fundamental to building apps in my opinion. 
+
+Thinking about application structure using Svelte was challenging, but ultimately made it so I really learned to power and limitations of Svelte. Svelte comes with a very minimal structure out of the box and it offers no guidance how to create new layers of complexity. 
+
 #### Accomplishments
 - [X] Researched Svelte framework
 - [X] Came up with a concept and made some sketches
