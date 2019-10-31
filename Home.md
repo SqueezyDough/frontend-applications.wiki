@@ -1,4 +1,8 @@
 # Weekly reports
+
+> #### Tip
+> Looking at the accomplishments and struggles is an easy way to get a quick overview of the week
+
 ## Table of contents
 * [Weekly report 1](#1)
 * * [Weekly review](#1.1)
@@ -8,11 +12,7 @@
 * * [Skills gained](#1.3)
 
 * [Weekly report 2](#2)
-* * [Weekly review](#2.1)
-* * * [Accomplishments](#2.1.1)
-* * * [Struggles](#2.1.2)
-* * [Documentation](#2.2)
-* * [Skills gained](#2.3)
+* * [Skills gained](#2.1)
 
 * [Weekly report 3](#3)
 * * [Weekly review](#3.1)
@@ -23,6 +23,7 @@
 
 <a name="1"></a>
 ## Weekly Report 1
+<a name="1.1"></a>
 ### Weekly review
 ##### Getting started
 The week started with a visit to the Dutch Tropenmuseum. We were introduced to the assignment and we could look around for some inspiration. 
@@ -32,9 +33,49 @@ The next day we moved to our working place in Leiden. After the first few presen
 After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. More on Svelte in the documentation.
 
 ##### My first experience with Sparql
-My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query.
+My first real struggle came with understanding Sparql. I've had some Sql experience so it was easy to understand its structure, but Sparql uses a lot of keywords which I had to learn. I've sat down with Robin to work out what everything meant and after some hours of experimentation I managed to assemble my query. it looks like this:
 
-The next step was to put the query in javascript. Laurens already made an example for this, I only had to implement into my framework. This did take more effort than I originally thought, but after an hour or so I've managed to do it.
+```
+export default function() {
+  const url ="https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-34/sparql"
+
+  const query = `
+  PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+  PREFIX dc: <http://purl.org/dc/elements/1.1/>
+  PREFIX dct: <http://purl.org/dc/terms/>
+  PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+  PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+  PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+  SELECT distinct ?result ?title ?place ?placeName ?type ?image
+  WHERE {
+    <https://hdl.handle.net/20.500.11840/termmaster8401> skos:narrower* ?place .
+    ?place skos:prefLabel ?placeName .
+
+    VALUES ?type {"Godenbeeld" "godenbeeld"}
+    ?result dc:title ?title ;
+          dc:type ?type ;
+            dct:spatial ?place ;
+          edm:isShownBy ?image
+  }
+  ORDER BY ?result
+  LIMIT 200
+  `
+
+function runQuery(url, query){
+      return fetch(url+"?query="+ encodeURIComponent(query) +"&format=json")
+        .then(res => res.json())
+        .then(json => {
+          return json.results.bindings;
+      })
+    }
+
+    return runQuery(url, query)
+}
+```
+I fetch all "Godenbeeld" items from Southeast Asia + getting the titles and images. I also add the preferred place name so I can show a name to my users instead of a uri.
+
+The next step was to put the query in javascript. Laurens already made an example for this, I only had to implement into my framework. This did take more effort than I originally thought, but after an hour or so I've managed to do it. You can see the function at the bottom. It isn't really rocket science.
 
 ##### Building Components
 Another challenge was to create a component which loads the data and generate HTML. In Svelte this is rather easy to do though and it is well documented on the Svelte website. I write more on this in the documentation section but in short it looks something like this:
@@ -57,6 +98,7 @@ A good application structure is always the most important thing I keep in mind w
 
 More about how I did it with Svelte in the docs!
 
+<a name="1.1.1"></a>
 #### Accomplishments
 - [X] Researched Svelte framework
 - [X] Came up with a concept and made some sketches
@@ -66,22 +108,27 @@ More about how I did it with Svelte in the docs!
 - [X] Dynamically generate HTML from data
 - [X] Pass data to a separate component using props
 
+<a name="1.1.2"></a>
 #### Struggles
 - [ ] Create a robust app structure for Svelte. Svelte offers little guidance in this regard.
 - [ ] Load data from app instance, then pass it to the component. I struggle to import the query from another file.
 
+<a name="1.2"></a>
 ### Documentation
 [](Svelte)
 
+<a name="1.3"></a>
 ### Skills gained
 * Work with Sparql
 * Fetch data using javascript
 * Create components
 
+<a name="2"></a>
 ## Weekly Report 2 - Herfstvakantie
 ### Going Dark
 ![](https://thumbs.gfycat.com/BeautifulAnotherHamadryas-size_restricted.gif)
 
+<a name="2.1"></a>
 ### Skills gained
 * `npm install m4-assault-rifle`
 * `git gut --camping`
@@ -92,6 +139,7 @@ More about how I did it with Svelte in the docs!
 
 <a name="3"></a>
 ## Weekly Report 3
+<a name="3.1"></a>
 ### Weekly review
 ##### Fetch data from App instance
 A very important thing I wanted to achieve was to load all the data from the App.svelte file and pass it via props to the corresponding component. I didn't want the query right inside the file, but I wanted it to be a separate file and import it like a module. This was quite the challenge with Svelte as it is designed to just pass data to components and not the other way around. In fact this was the hardest challenge thus far and it did cost me perhaps a whole day to make it work. After some help from Martijn we figured out that if you were to import a js file which only holds a function, the entire file basically will be inserted and you will be able to call the function as it were defined in the file itself. Ultimately the code looks like this:
@@ -132,7 +180,7 @@ onMount( async () => {
 ``` 
 Images urls that are no-image files are saved in this query. Sadly I had to do this manually as you can't see it by looking at the url. The results are then filtered using a filter function. Another thing I'm not happy about is that I have to give an index number from the array. I've tried to do it with a map or forEach but wasn't successful.
 
-##### repurposing the homepage
+##### Repurposing the homepage
 With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component. I'll explain more on routing in the docs. For now I focus on latter 2.
 
 ```
@@ -210,6 +258,7 @@ I simply say here when you request region with an id (region uri in this case) s
 ##### Creating modular css
 With this code my app was basically finished. It only lacked some styling. Since my internship last year, creating a good structure for your css has been just as important as the application structure itself. Since the tight time schedule I used sass again to create a modular css framework, but since svelte is component based it required a new approach for implementation. Components should be as small as possible for its code and also its styling. It should be standing on its own and still work and look the same in other contexts. This creates a problem though, since you don't want to declare the same font-size every single time. Whenever a global style changes the component should adapt to that as well. I chose to create a global sass file which I include into a component when I want to use global styles and add styles which are strictly of importance to the component itself to the component. Furthermore I create partial sass files to create a separation of concerns. So a sass file for base styles and another to save my variables.
 
+<a name="3.1.1"></a>
 #### Accomplishments
 - [X] Import functions from a separate js file
 - [X] Fetch data from App.svelte and pass it to components
@@ -220,12 +269,15 @@ With this code my app was basically finished. It only lacked some styling. Since
 - [X] Create a CSS structure
 - [X] Add some basic styling
 
+<a name="3.1.2"></a>
 #### Struggles
 - [ ] Deploying App
 
+<a name="3.2"></a>
 ### Documentation
 [](Svelte)
 
+<a name="3.3"></a>
 ### Skills gained
 * How to import functions
 * Exercise with filtering arrays and more complex arrays containing objects
