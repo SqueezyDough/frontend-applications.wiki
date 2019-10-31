@@ -206,3 +206,6 @@ lastly the routing looks like this:
 </Route>
 ```
 I simply say here when you request region with an id (region uri in this case) serve the region component with the parameters from the request and the results from the query.
+
+##### Creating modular css
+With this code my app was basically finished. It only lacked some styling. Since my internship last year creating a good structure for your css has been just as important as the application structure itself. Since the tight time schedule I used sass again to create a modular css framework, but since svelte is component based it required a new approach for implementation. Components should be as small as possible for its code and also its styling. It should be standing on its own and still work and look the same in other contexts. This creates a problem though, since you don't want to declare the same font-size every single time. Whenever a global style changes the component should adapt to that as well. I chose to create a global sass file which I include into a component when I want to use global styles and add styles which are strictly of importance to the component itself to the component. Furthermore I create partial sass files to create a separation of concerns. So a sass file for base styles and another to save my variables.
