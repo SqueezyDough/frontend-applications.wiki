@@ -109,6 +109,8 @@ This had to be a async function since fetching data was asynchronous by default.
 ##### Filtering the results
 Another major thing I have done is filtering the results I got from the query so it would no longer give me items with no image or with no useful title. The entire function now looks like this:
 ```
+// App.svelte
+
 onMount( async () => {
     let rawData = await fetchData();
 
@@ -134,6 +136,8 @@ Images urls that are no-image files are saved in this query. Sadly I had to do t
 With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component. I'll explain more on routing in the docs. For now I focus on latter 2.
 
 ```
+// Region.svelte
+
  import Button from '../components/Button.svelte'
 
     export let results;
@@ -157,4 +161,48 @@ With the code above I've managed to load all statues from southeast-asia and put
 
     $: regions = removeDuplicates(objects, "uri")
 ```
+In the first part I execute a map function over all the results (array with objects) and create new simpler objects from them. The region url contains a fixed part and the last part contains the uri for the region. It's only the last part I was interested in so I could use it for my routes, so I split the string into an array and separate it the '/' part. The last item from that array now contains the uri and I pop that one and save it as a property in the new object.
 
+But there was a new problem. Sometimes the region uri was the same. Somehow I had to remove the objects that contained a duplicate uri. This is easy to do with just a simple array (like using Set()), but this one contained objects which made it much harder. I had to borrow some code which uses another filter function and indexOf to track the duplicated properties.
+
+After that I could just safely pass it to my component like this:
+```
+// Region.svelte
+
+ {#each regions as data}
+   <li>
+       <Button {data}/>
+   </li>
+
+   {:else}
+
+   Loading...
+{/each}
+```
+
+The button component looks like this:
+```
+// Button.svelte
+
+<script>
+    export let data;
+</script>
+
+<style lang="scss">
+</style>
+
+<a href="/region/{data.uri}">
+    {data.name}
+</a>
+```
+As you can see I keep the names within my component generic. A component should be able to handle different types of data so it would only make sense to use generic names. That's also why I don't load data inside the component but pass it through using props outside the component.
+
+lastly the routing looks like this:
+```
+// App.svelte
+
+<Route path="/region/:id" let:params>
+   <Region regionUri="{params.id}" {results}/>
+</Route>
+```
+I simply say here when you request region with an id (region uri in this case) serve the region component with the parameters from the request and the results from the query.
