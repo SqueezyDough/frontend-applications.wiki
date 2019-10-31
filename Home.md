@@ -136,7 +136,7 @@ Images urls that are no-image files are saved in this query. Sadly I had to do t
 With the code above I've managed to load all statues from southeast-asia and put them in a list. This was only part of what I was trying to build. I want the homepage to just contain all region names from the items I've fetched. Clicking on a region will show you all the different statues from that region. This firstly required me to have routing, secondly I've had to filter all the region names from the results and lastly I had to pass the data to the correct component. I'll explain more on routing in the docs. For now I focus on latter 2.
 
 ```
-// Region.svelte
+// Home.svelte
 
  import Button from '../components/Button.svelte'
 
@@ -167,7 +167,7 @@ But there was a new problem. Sometimes the region uri was the same. Somehow I ha
 
 After that I could just safely pass it to my component like this:
 ```
-// Region.svelte
+// Home.svelte
 
  {#each regions as data}
    <li>
