@@ -30,6 +30,7 @@ The next day we moved to our working place in Leiden. After the first few presen
 
 ![](https://github.com/SqueezyDough/frontend-applications/blob/master/wiki/sketch.png?)
 
+I wanted to present information of the statue and a map where you can see where the statue originated from.
 After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. 
 
 ##### My first experience with Sparql
