@@ -28,7 +28,7 @@ The week started with a visit to the Dutch Tropenmuseum. We were introduced to t
 
 The next day we moved to our working place in Leiden. After the first few presentations I've worked on my first draft for my concept. It took some time to come up with a concept but after a while I decided to focus on tourists who go/went to Asia. The is still some ignorance about Asian gods statues. Tourists mostly identify the all as Buddha. This isn't remotely true. Since our client has a big collection of gods statues, they can easily provide me with enough data to show to my target audience. Here is my first sketch:
 
-
+![](https://github.com/SqueezyDough/frontend-applications/blob/master/wiki/sketch.png?)
 
 After this rather short ideation phase I've done some research about Svelte itself an downloaded its template. 
 
