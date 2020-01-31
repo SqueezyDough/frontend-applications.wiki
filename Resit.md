@@ -23,11 +23,13 @@ When the value changes the DOM automatically updates.
 ```
 
 ### Change value
+Event to change the value.
 ```
 <button class="cards-container__cards-btn" on:click={(event) => ($text = event.target.querySelector('span').textContent)}>
 ```
 
 ### Unique region names
+List is dynamic and has only unique values. I've used a Set to do this.
 ```
     $: regionNames = results.map( item => item.placeName.value );
 
