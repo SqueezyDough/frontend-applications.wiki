@@ -11,6 +11,7 @@ const text = persist('text', '')
 ```
 
 ### Bind value
+When the value changes the DOM automatically updates.
 ```
 {#if $text}
    <a href="{$text}" target="_blank" class="termmaster-uri">
